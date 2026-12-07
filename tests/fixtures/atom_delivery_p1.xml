@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture (hand-built): delivery evidence inside period 1 only.
+     Subscription start 2026-12-07T00:00:00Z, period_days=7, so period 1 is
+     [2026-12-07, 2026-12-14). The 2026-12-10 entry is in-window; the 2026-12-03
+     entry is before the window. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:example.com,2026:/delivery</id>
+  <title>Example delivery feed</title>
+  <updated>2026-12-10T09:00:00Z</updated>
+  <entry>
+    <id>tag:example.com,2026:delivery/1</id>
+    <title>Weekly progress report</title>
+    <updated>2026-12-03T09:00:00Z</updated>
+  </entry>
+  <entry>
+    <id>tag:example.com,2026:delivery/2</id>
+    <title>Weekly progress report</title>
+    <updated>2026-12-10T09:00:00Z</updated>
+  </entry>
+</feed>

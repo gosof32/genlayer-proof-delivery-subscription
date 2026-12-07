@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture (hand-built): boundary timestamps. Period 1 is
+     [2026-12-07, 2026-12-14) and period 2 is [2026-12-14, 2026-12-21).
+     The entry exactly at 2026-12-07T00:00:00Z belongs to period 1 (start
+     inclusive); the entry exactly at 2026-12-14T00:00:00Z belongs to period 2
+     (end exclusive). -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:example.com,2026:/delivery</id>
+  <title>Example delivery feed</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <entry>
+    <id>tag:example.com,2026:delivery/b1</id>
+    <title>Weekly progress report</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+  </entry>
+  <entry>
+    <id>tag:example.com,2026:delivery/b2</id>
+    <title>Weekly progress report</title>
+    <updated>2026-12-14T00:00:00Z</updated>
+  </entry>
+</feed>

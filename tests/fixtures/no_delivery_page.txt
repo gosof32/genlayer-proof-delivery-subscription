@@ -1,0 +1,7 @@
+Acme delivery page, rendered as plain text. Synthetic fixture (hand-built): the
+page explicitly says no delivery happened in the period.
+
+Acme
+Weekly status
+
+No progress report was published for the week of 10 December 2026.

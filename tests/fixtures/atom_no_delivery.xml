@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture (hand-built): entries exist, but none inside period 1
+     [2026-12-07, 2026-12-14) — both predate the subscription start. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:example.com,2026:/delivery</id>
+  <title>Example delivery feed</title>
+  <updated>2026-12-05T09:00:00Z</updated>
+  <entry>
+    <id>tag:example.com,2026:delivery/0a</id>
+    <title>Weekly progress report</title>
+    <updated>2026-12-03T09:00:00Z</updated>
+  </entry>
+  <entry>
+    <id>tag:example.com,2026:delivery/0b</id>
+    <title>Weekly progress report</title>
+    <updated>2026-12-05T09:00:00Z</updated>
+  </entry>
+</feed>

@@ -1,0 +1,10 @@
+Acme delivery page, rendered as plain text. Synthetic fixture (hand-built, in the
+shape of what gl.nondet.web.render(url, mode="text") returns for
+https://example.com/delivery-page).
+
+Acme
+Weekly status
+
+Acme shipped the weekly progress report on 10 December 2026.
+The weekly progress report is live.
+Acme posted an update on 20 December 2026.
